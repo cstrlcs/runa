@@ -1,0 +1,13 @@
+{
+  "name": "@cms/editor",
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "build": "bun run build.ts",
+    "dev": "bun run build.ts --watch"
+  },
+  "devDependencies": {
+    "@types/bun": "^1.2.0"
+  },
+  "packageManager": "bun@1.3.10"
+}

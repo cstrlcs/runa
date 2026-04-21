@@ -1,0 +1,12 @@
+{
+  "extends": "@cstrlcs/configs/tsconfig/base.json",
+  "compilerOptions": {
+    "rootDir": ".",
+    "moduleResolution": "bundler"
+  },
+  "references": [
+    { "path": "./packages/server" },
+    { "path": "./packages/editor" },
+    { "path": "./apps/example" }
+  ]
+}
