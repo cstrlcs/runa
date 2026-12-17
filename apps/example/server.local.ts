@@ -16,6 +16,7 @@ const server = Bun.serve({
       OPTIONS: () => new Response(null, { headers: CORS }),
       POST: async (req) => {
         await adapter.save((await req.json()) as Record<string, string>);
+
         return Response.json({ ok: true }, { headers: CORS });
       },
     },

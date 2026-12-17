@@ -1,6 +1,6 @@
-import type { Adapter } from "../index.ts";
 import { readFile, writeFile } from "node:fs/promises";
 
+import type { Adapter } from "../index.ts";
 import { mergeJson } from "./utils.ts";
 
 export function localAdapter(path: string): Adapter {

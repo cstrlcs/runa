@@ -8,7 +8,9 @@ document.querySelector<HTMLDivElement>("#app")!.innerHTML = `
   <p data-cms="body">${data.body}</p>
 
   <ul data-cms="tags" data-cms-array>
-    ${data.tags.map((tag, index) => `<li><span>${index + 1}. </span><span data-cms-item>${tag}</span></li>`).join("")}
+    ${data.tags
+      .map((tag, index) => `<li><span>${index + 1}. </span><span data-cms-item>${tag}</span></li>`)
+      .join("")}
   </ul>
 
   <p data-cms="author.name">${data.author.name}</p>

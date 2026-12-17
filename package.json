@@ -1,11 +1,8 @@
 {
   "name": "cms",
   "private": true,
-  "workspaces": [
-    "apps/*",
-    "packages/*"
-  ],
   "type": "module",
+  "workspaces": ["apps/*", "packages/*"],
   "scripts": {
     "dev": "turbo run dev server",
     "build": "turbo run build",

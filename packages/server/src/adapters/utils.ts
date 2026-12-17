@@ -1,9 +1,10 @@
-const FORBIDDEN = new Set(["__proto__", "constructor", "prototype"]);
+const FORBIDDEN = new Set([
+  "__proto__",
+  "constructor",
+  "prototype",
+]);
 
-export function mergeJson(
-  current: Record<string, unknown>,
-  incoming: Record<string, unknown>,
-): string {
+export function mergeJson(current: Record<string, unknown>, incoming: Record<string, unknown>): string {
   const result = structuredClone(current);
 
   for (const [path, value] of Object.entries(incoming)) {
@@ -25,7 +26,10 @@ export function mergeJson(
       const next = node[part];
 
       if (typeof next !== "object" || next === null || Array.isArray(next)) {
-        const where = parts.slice(0, i + 1).join(".");
+        const where = parts
+          .slice(0, i + 1)
+          .join(".");
+
         throw new Error(`Cannot descend into non-object at "${where}"`);
       }
 
@@ -37,6 +41,7 @@ export function mergeJson(
     if (!Object.hasOwn(node, leaf)) {
       throw new Error(`Unknown field: "${path}"`);
     }
+
     node[leaf] = value;
   }
 

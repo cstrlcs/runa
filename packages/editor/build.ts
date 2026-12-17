@@ -14,7 +14,10 @@ async function build() {
   });
 
   if (result.success) {
-    console.log(`[cms/editor] built ${result.outputs.map((output) => output.path).join(", ")}`);
+    console.log(`[cms/editor] built ${result.outputs
+      .map((output) => output.path)
+      .join(", ")}`);
+
     return;
   }
 

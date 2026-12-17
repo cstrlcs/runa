@@ -7,8 +7,6 @@
     "./adapters/local": "./src/adapters/local.ts",
     "./adapters/github": "./src/adapters/github.ts"
   },
-  "devDependencies": {
-    "@types/bun": "^1.2.0"
-  },
+  "devDependencies": { "@types/bun": "^1.2.0" },
   "packageManager": "bun@1.3.10"
 }
